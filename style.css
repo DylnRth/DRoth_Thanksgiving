@@ -52,6 +52,26 @@ body {
   85.71%, 100% { background-image: url('img/turkey_table\ \(1\).svg'); }
 }
 
+/* Navbar Buttons */
+.nav-btn {
+  font-family: 'Anton', sans-serif;
+  color: #fbf6ef;
+  background-color: transparent;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  font-size: 1,1rem;
+  letter-spacing: 0.75px;
+  transition: all 0.25s ease;
+}
+
+.nav-btn:hover,
+.nav-btn:focus {
+  color: #e89b3c;
+  background-color: rgba(251, 246, 239, 0.08);
+  border-color: #e89b3c;
+}
+
 /* Hero Banner*/
 .event-banner {
   background-color: #fbf6ef;
