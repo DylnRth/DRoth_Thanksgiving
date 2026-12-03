@@ -127,12 +127,10 @@ body {
   display: block;
 }
 
+
+/* cards */
 .event-schedule {
-  padding: 1rem 1.5rem 1rem 1.5rem;
-  padding-top: 1rem;
-  padding-right: 1.5rem;
-  padding-bottom: 1rem;
-  padding-left: 1.5rem;
+  padding-bottom: 2rem;
 }
 
 .schedule-title {
@@ -145,4 +143,9 @@ body {
 
 .schedule-card {
   align-self: flex-start;
+  padding: 1rem 1.5rem 1rem 1.5rem;
+  padding-top: 1rem;
+  padding-right: 1.5rem;
+  padding-bottom: 1rem;
+  padding-left: 1.5rem;
 }
