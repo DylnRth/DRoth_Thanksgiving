@@ -126,3 +126,23 @@ body {
   object-position: center;
   display: block;
 }
+
+.event-schedule {
+  padding: 1rem 1.5rem 1rem 1.5rem;
+  padding-top: 1rem;
+  padding-right: 1.5rem;
+  padding-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.schedule-title {
+  font-family: 'Rubik Dirt', cursive;
+}
+
+.schedule-card {
+  border: 2px solid black;
+}
+
+.schedule-card {
+  align-self: flex-start;
+}
