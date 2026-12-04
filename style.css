@@ -155,12 +155,39 @@ body {
 /* menu */
 .menu-box {
   border: 2px solid black;
+  margin: 2rem auto 4rem;
+  padding: 2.5rem 1.5rem 3rem;
+  max-width: 90%;
 }
 
 .menu-title {
   font-family: 'Rubik Dirt', cursive;
+  font-size: 3.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.menu-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.menu-sections {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.65rem;
+  letter-spacing: 0.5px;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.menu-items {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
 }
 
 .menu-hr {
-  width: 50%;
+  width: 65%;
+  border-color: #111111;
+  opacity: 1;
+  margin: 0.5rem auto;
 }
