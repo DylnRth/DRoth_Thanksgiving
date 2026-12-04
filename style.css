@@ -128,7 +128,7 @@ body {
 }
 
 
-/* cards */
+/* Schedule cards + ticket cards */
 .event-schedule {
   padding-bottom: 2rem;
 }
@@ -190,4 +190,9 @@ body {
   border-color: #111111;
   opacity: 1;
   margin: 0.5rem auto;
+}
+
+.foot {
+  background-color: antiquewhite;
+  border-top: 0.5px solid lightgray;
 }
