@@ -87,7 +87,7 @@ body {
 }
 
 .event-details {
-  padding: clamp(2.5rem, 5vw, 5.5rem) clamp(2rem, 4vw, 4.5rem);
+  padding: clamp(2.5rem, 5vw, 5.5rem) clamp(2rem, 4vw, 4.5rem) 0;
 }
 
 .event-details h1 {
@@ -113,10 +113,6 @@ body {
   margin-bottom: clamp(1.25rem, 2.5vw, 2.25rem);
 }
 
-.event-details {
-  padding: clamp(2.5rem, 5vw, 5.5rem) clamp(2rem, 4vw, 4.5rem) 0;
-}
-
 /* Right Side Photo */
 .event-photo-wrapper {
   position: relative;
@@ -132,7 +128,6 @@ body {
   object-position: center;
   display: block;
 }
-
 
 /* Schedule cards + ticket cards */
 .event-schedule {
@@ -242,4 +237,62 @@ body {
 .foot svg {
   margin-left: 0.5rem;
   vertical-align: -2px;
+}
+
+/* Mobile Version */
+@media (max-width: 768px) {
+  .navColor {
+    padding: 0.5rem 1rem;
+    height: auto;
+    min-height: 70px;
+  }
+
+  .navbar-brand .navLogo {
+    width: 105px;
+    height: 45px;
+  }
+
+  .nav-btn {
+    padding: 0.35rem 0.55rem;
+    font-size: 0.9rem;
+  }
+
+  .event-banner {
+    padding-bottom: 2.5rem;
+  }
+
+  .event-details {
+    padding: 2rem 1.5rem 1.5rem;
+  }
+
+  .event-photo-wrapper {
+    min-height: 280px;
+  }
+
+  .schedule-note {
+    font-size: 1.15rem;
+    padding: 0 1rem;
+  }
+
+  .menu-box {
+    max-width: 92%;
+    padding: 2rem 1rem 2.25rem;
+    margin: 1.5rem auto 3rem;
+  }
+
+  .menu-title {
+    font-size: 2.5rem;
+  }
+
+  .menu-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .menu-items {
+    font-size: 1.05rem;
+  }
+
+  .menu-hr {
+    width: 85%;
+  }
 }
