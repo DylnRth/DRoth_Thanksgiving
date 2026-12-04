@@ -6,6 +6,12 @@ body {
   margin: 0;
 }
 
+#schedule,
+#menu,
+#tickets {
+  scroll-margin-top: 95px;
+}
+
 /* Navbar & Logo Animation */
 .navColor {
   background-color: #241911;
@@ -152,6 +158,38 @@ body {
   margin-bottom: 0;
 }
 
+/* Ticket Section & Buttons */
+.tickets-section {
+  padding-bottom: 4rem;
+}
+
+.ticket-card {
+  max-width: 440px;
+}
+
+.btn-solid.theme-primary {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Anton', sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.75px;
+  background-color: #241911;
+  color: #fbf6ef;
+  border: 2px solid #241911;
+  border-radius: 4px;
+  padding: 0.65rem 1.25rem;
+  transition: all 0.25s ease;
+}
+
+.btn-solid.theme-primary:hover,
+.btn-solid.theme-primary:focus {
+  background-color: #e89b3c;
+  color: #241911;
+  border-color: #241911;
+}
+
 /* menu */
 .menu-box {
   border: 2px solid black;
@@ -192,7 +230,16 @@ body {
   margin: 0.5rem auto;
 }
 
+/* Footer */
 .foot {
-  background-color: antiquewhite;
-  border-top: 0.5px solid lightgray;
+  background-color: #241911;
+  color: #ffffff;
+  border-top: 3px solid #e89b3c;
+  padding: 1.5rem 1rem;
+  margin-bottom: 0;
+}
+
+.foot svg {
+  margin-left: 0.5rem;
+  vertical-align: -2px;
 }
