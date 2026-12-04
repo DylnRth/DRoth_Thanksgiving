@@ -157,6 +157,10 @@ body {
   border: 2px solid black;
 }
 
+.menu-title {
+  font-family: 'Rubik Dirt', cursive;
+}
+
 .menu-hr {
   width: 50%;
 }
