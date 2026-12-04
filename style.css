@@ -153,3 +153,10 @@ body {
 }
 
 /* menu */
+.menu-box {
+  border: 2px solid black;
+}
+
+.menu-hr {
+  width: 50%;
+}
